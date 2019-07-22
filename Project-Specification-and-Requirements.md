@@ -2,14 +2,14 @@ _This document is used for understanding the requirements and specifications tha
 
 ### Document outline:
 
-* [Stack](https://github.com/stefanalexlupu/primire/wiki/_new#stack)
-* [Security and Authentication](https://github.com/stefanalexlupu/primire/wiki/_new#security-and-authentication)
-* [My Profile (Page)](https://github.com/stefanalexlupu/primire/wiki/_new#my-profile-page)
-* [About the Department (Page)](https://github.com/stefanalexlupu/primire/wiki/_new#about-the-department)
-* [Leader Panel (Page)](https://github.com/stefanalexlupu/primire/wiki/_new#leader-panel-page)
-* [Team Builder](https://github.com/stefanalexlupu/primire/wiki/_new#team-builder)
-* [Active Team](https://github.com/stefanalexlupu/primire/wiki/_new#active-team)
-* [Future improvements and ideas](https://github.com/stefanalexlupu/primire/wiki/_new#future-improvements)
+* [Stack](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#stack)
+* [Security and Authentication](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#security-and-authentication)
+* [My Profile (Page)](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#my-profile-page)
+* [About the Department (Page)](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#about-the-department)
+* [Leader Panel (Page)](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#leader-panel-page)
+* [Team Builder](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#team-builder)
+* [Active Team](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#active-team)
+* [Future improvements and ideas](https://github.com/stefanalexlupu/primire/wiki/Project-Specification-and-Requirements#future-improvements)
 
 # Stack
 
