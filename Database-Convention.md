@@ -18,7 +18,7 @@ Volunteer documents are the model for the view “My Profile”. The document co
 
 ```
 {
-  profilePictureUrl,
+  profilePictureUrl?,
   name,
   defaultRole?,
   status,
@@ -30,7 +30,7 @@ Volunteer documents are the model for the view “My Profile”. The document co
 
 |Property|Type|Optional|Description|
 |---|---|---|---|
-|`profilePictureUrl`|String|false|URL to the profile picture to display|
+|`profilePictureUrl`|String|true|URL to the profile picture to display|
 |`name`|String|false|Volunteer display name|
 |`status`|Status|false|Volunteer enrollment status|
 |`defaultRole`|Role|true|The default role of the volunteer, if chosen|
