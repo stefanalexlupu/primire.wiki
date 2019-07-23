@@ -10,7 +10,7 @@ Attributes in a document will have a **type** and an **optional** flag. The type
 
 Contains documents referring the profile data of a volunteer (which will be displayed in the page “My Profile”). Documents in this collection will follow the convention for document: volunteer.
 
-Document **ids** will match the user **uid** of which additional information is stored. This convention is used to making security rules with less database reads.
+Document **ids** will match the user **uid** of which additional information is stored. This convention is used in order to enable writing security rules with less database reads.
 
 # Document: Volunteer
 
